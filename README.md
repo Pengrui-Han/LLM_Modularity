@@ -3,10 +3,10 @@
 
 <p align="left">
     <a href="https://pengrui-han.github.io/LLM_Modularity_Page/"><img alt="Project Page" src="https://img.shields.io/badge/Project-Page-blue"></a>
-    <a href="#"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-TBD-red?logo=arxiv"></a>
+    <a href="https://arxiv.org/abs/2608.13567"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-2608.13567-red?logo=arxiv"></a>
     <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/LICENSE-MIT-green"></a>
 </p>
-<!-- arXiv badge is a placeholder; set the link + id on publication. -->
+
 
 > **TL;DR** — Large language models develop segregated, domain-specific neuron
 > populations that mirror the functional networks of the human brain.
@@ -24,8 +24,6 @@ that support each of 46 reasoning tasks across four cognitive domains —
 **Social reasoning (Theory of Mind)** — and show, via neuron-overlap and causal
 ablation, that LLMs develop segregated, domain-specific neuron populations that
 mirror the functional networks of the human brain.
-
-> 📄 Project page & paper link will be added upon publication.
 
 ---
 
@@ -175,7 +173,15 @@ full details.
 ## Citation
 
 ```
-TBD — citation will be added upon publication.
+@misc{han2026modularcognitivearchitectureemerges,
+      title={Modular Cognitive Architecture Emerges in Large Language Models}, 
+      author={Pengrui Han and Jacob Andreas and Evelina Fedorenko and Andrea Gregor de Varda},
+      year={2026},
+      eprint={2608.13567},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI},
+      url={https://arxiv.org/abs/2608.13567}, 
+}
 ```
 
 ## License
